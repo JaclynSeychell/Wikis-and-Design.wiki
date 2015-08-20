@@ -3,9 +3,9 @@ Battleships is family-friendly 2-player game suitable for all ages. This classic
 
 
 #4. User Interface
-Splash Screen /Intro - The intro displays the picture of rival battleships facing each other and a background of violent storms. This is a very short animation with the sound of orchestrated symphony war-like music. 
+****Splash Screen /Intro**** - The intro displays the picture of rival battleships facing each other and a background of violent storms. This is a very short animation with the sound of orchestrated symphony war-like music. 
 
-Main Menu - This screen is the main menu for the game where the user can choose to start the game with the computer or another player. The main opening screen displays a sound of orchestrated symphony of war-like music played within the background. The main menu is slightly less plain than the splash screen so it is easier for the user to find all the relevant buttons.
+****Main Menu ****- This screen is the main menu for the game where the user can choose to start the game with the computer or another player. The main opening screen displays a sound of orchestrated symphony of war-like music played within the background. The main menu is slightly less plain than the splash screen so it is easier for the user to find all the relevant buttons.
 
 Quit Game - The quit menu displays the same colour theme of the team colours red and blue, very similar to the intro screen. The quit menu allows the user to select Yes or No before quitting to ensure they are sure they wish to stop. When selecting the Yes the game will terminate and bring back to the main menu. 
 
