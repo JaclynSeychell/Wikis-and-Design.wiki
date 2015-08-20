@@ -72,7 +72,7 @@ Options:
    1. Continue - Progresses to High Score Screen
 
 
-### 3.6   High Score
+### 3.7   High Score
 
 Lists Name of Player and respective High Scores in descending order
 
@@ -80,7 +80,7 @@ Options:
 
    1. Continue - Progresses to Closing Credits Screen
 
-### 3.7   Closing Credits
+### 3.8   Closing Credits
 
 Scrolls the credits of the Game Developers
 
