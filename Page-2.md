@@ -85,3 +85,16 @@ Options:
 Scrolls the credits of the Game Developers
 
 Returns to Main Menu Once Complete
+
+
+### 5  Game Play
+
+2 player turn based game.
+
+Starting player is randomised.
+
+At the Start of the game both players select where to place their ships on their own play grid
+
+Each Player takes a turn to select a cell on the opposing player's grid to fire a missile at.
+
+If 
