@@ -7,6 +7,7 @@
 ### **Game Title:**  
      BattleShips
 
+[[images/logo_design.png]]
 # 3. Game Screens
 
 ### 3.1   Intro / Splash Screen
