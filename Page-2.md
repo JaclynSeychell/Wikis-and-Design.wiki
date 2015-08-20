@@ -21,10 +21,10 @@ The Intro / Splash screen is visible to 4 seconds until auto-progressing to the 
 
 ### 3.2   Main Menu
 
-The Main Menu screen contains three options
+Displays two options
 
-* Quit - Closes Program
-* New Game - Opens The Player Name Input Screen
+       1. Quit - Closes Program
+       2. New Game - Opens The Player Name Input Screen
 
 ### 3.3   Player Name Input
 
@@ -60,22 +60,28 @@ Displays "Quit Game?"
 
 Two options:
 
- Y Button - Closes Game
- N Button - Returns to Options Screen
+   1. "Y" Button - Closes Game
+   2. "N" Button - Returns to Options Screen
 
 ### 3.6   Win Screen
 
 Displays the Name of the Winner and a Congratulatory Message.
 
-Option:
+Options:
 
-Continue - Progresses to High Score Screen
+   1. Continue - Progresses to High Score Screen
 
 
 ### 3.6   High Score
 
 Lists Name of Player and respective High Scores in descending order
 
+Options:
+
+   1. Continue - Progresses to Closing Credits Screen
+
 ### 3.7   Closing Credits
 
 Scrolls the credits of the Game Developers
+
+Returns to Main Menu Once Complete
