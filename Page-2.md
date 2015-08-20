@@ -93,8 +93,12 @@ Returns to Main Menu Once Complete
 
 Starting player is randomised.
 
-At the Start of the game both players select where to place their ships on their own play grid
+At the Start of the game both players select where to place their ships on their own play grid.
 
 Each Player takes a turn to select a cell on the opposing player's grid to fire a missile at.
 
-If 
+If the missile is fired at a populated cell. a message appears saying "HIT" and the previously blank cell is replaced by a cell with a Red "X".
+
+If the missile is fired at an unpopulated cell. a message appears saying "MISS" and the previously blank cell is replaced by a cell with a Blue "O".
+
+The Game continues until one played has had all populated cells on a single Battle Ship hit with missiles.
